@@ -3,7 +3,7 @@
     "description": "A fast file manager for Windows, written in Rust.",
     "homepage": "https://rustyfiles.com",
     "license": "MIT",
-    "notes": "Settings live in the data folder, which Scoop keeps across updates (persist).",
+    "notes": "Settings live in the data folder, which Scoop persists across updates (in scoop/persist).",
     "architecture": {
         "64bit": {
             "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.1.6/rustyfiles-win-Portable.zip",
